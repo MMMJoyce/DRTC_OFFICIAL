@@ -1,0 +1,5 @@
+{
+  "name": "DRTC EMR Simulation",
+  "description": "A realistic, click-based simulation that mirrors an EMR environment for dental receptionists. The simulation allows learners to confidently navigate, view, and edit key patient information while performing essential front desk tasks.",
+  "requestFramePermissions": []
+}
